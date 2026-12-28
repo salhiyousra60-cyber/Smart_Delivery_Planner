@@ -1,0 +1,4 @@
+algorithm,maximum_value,time_seconds
+Bottom-up,30,7.33998604118824e-05
+Top-down,30,0.0002570999786257744
+1D optimized,30,4.00003045797348e-05
